@@ -1,0 +1,12 @@
+# Eclipse
+.settings/
+
+# Build output
+bin/
+out/
+
+# Java
+*.class
+
+# Logs
+*.log
